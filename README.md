@@ -1,1 +1,1 @@
-# Vedamozhi-mqp
+# Vedamozhi-map
